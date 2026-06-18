@@ -1,0 +1,1690 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MobileHub Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                📱 MobileHub <span>Pro</span>
+            </div>
+
+            <div class="search-box">
+
+                <input type="text"
+                    id="searchInput"
+                    placeholder="Search Mobiles...">
+
+                <!-- Voice Search Integrated inside Search Box -->
+                <div class="voice-search">
+                    <button id="voiceBtn">
+                        🎤
+                    </button>
+                </div>
+
+                <button>
+                    <i class="fa fa-search"></i>
+                </button>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#products">Products</a></li>
+
+                <li><a href="#offers">Offers</a></li>
+
+                <li><a href="#reviews">Reviews</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <div class="cart">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cartCount">0</span>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero-slider">
+
+        <!-- Slide 1 -->
+
+        <div class="slide active">
+
+            <div class="slide-text">
+
+                <span class="offer-tag">
+                    🔥 20% OFF
+                </span>
+
+                <h1>
+                    iPhone 16 Pro
+                </h1>
+
+                <h3>
+                    Starting at ₹1,19,999
+                </h3>
+
+                <p>
+
+                    Flat ₹30,000 Discount
+
+                    <br>
+
+                    Exchange Bonus
+
+                    <br>
+
+                    No Cost EMI Available
+
+                </p>
+
+                <button class="hero-btn">
+                    Buy Now
+                </button>
+
+            </div>
+
+            <div class="slide-image">
+
+                <img src="WhatsApp Image 2026-06-18 at 10.49.48 PM (1).jpeg"
+                    alt="iPhone">
+
+            </div>
+
+        </div>
+
+        <!-- Slide 2 -->
+
+        <div class="slide">
+
+            <div class="slide-text">
+
+                <span class="offer-tag">
+                    🚀 New Launch
+                </span>
+
+                <h1>
+                    Samsung S25 Ultra
+                </h1>
+
+                <h3>
+                    Save ₹10,000
+                </h3>
+
+                <p>
+
+                    Free Galaxy Buds
+
+                    <br>
+
+                    Instant Bank Discount
+
+                </p>
+
+                <button class="hero-btn">
+
+                    Explore
+
+                </button>
+
+            </div>
+
+            <div class="slide-image">
+
+                <img src="samsung-galaxy-s25-ultra-5g-titanium-silverblue-512gb-12gb-ram-front-back-view.png"
+                    alt="Samsung">
+
+            </div>
+
+        </div>
+
+        <!-- Slide 3 -->
+
+        <div class="slide">
+
+            <div class="slide-text">
+
+                <span class="offer-tag">
+                    ⚡ Best Seller
+                </span>
+
+                <h1>
+                    Vivo X200 Pro
+                </h1>
+
+                <h3>
+                    Flat ₹5000 OFF
+                </h3>
+
+                <p>
+
+                    Premium Camera
+
+                    <br>
+
+                    ZEISS Lens
+
+                </p>
+
+                <button class="hero-btn">
+
+                    Shop Now
+
+                </button>
+
+            </div>
+
+            <div class="slide-image">
+
+                <img src="WhatsApp Image 2026-06-18 at 11.51.23 PM.jpeg"
+                    alt="Vivo">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+
+    <section class="features">
+
+        <div class="feature">
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            <h3>Free Delivery</h3>
+
+            <p>Free shipping all over India.</p>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-credit-card"></i>
+
+            <h3>Easy EMI</h3>
+
+            <p>No Cost EMI available.</p>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h3>100% Secure</h3>
+
+            <p>SSL Secure Payment.</p>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <h3>24×7 Support</h3>
+
+            <p>Always ready to help.</p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURED SMARTPHONE ================= -->
+
+    <section class="featured-phone">
+
+        <div class="featured-left">
+
+            <div class="phone-slider">
+
+                <img id="iphone"
+                    src="images apples.jpg"
+                    alt="iPhone">
+
+            </div>
+
+            <div class="small-images">
+
+                <img src="WhatsApp Image 2026-06-18 at 10.49.48 PM (1).jpeg" onclick="changeFeatured(this.src)">
+
+                <img src="images apples.jpg" onclick="changeFeatured(this.src)">
+
+                <img src="WhatsApp Image 2026-06-18 at 10.49.49 PM.jpeg" onclick="changeFeatured(this.src)">
+
+                <img src="apple-iphone-17-pro-max-2048gb-blue-a3526-eu-2.jpg" onclick="changeFeatured(this.src)">
+
+            </div>
+
+        </div>
+
+        <div class="featured-right">
+
+            <span class="featured-badge">
+                🔥 FEATURED PHONE
+            </span>
+
+            <h1>Apple iPhone 17 Pro Max</h1>
+
+            <div class="rating">
+
+                ⭐⭐⭐⭐⭐ (4.9)
+
+                <span>
+                    2456 Reviews
+                </span>
+
+            </div>
+
+            <div class="price-box">
+
+                <h2>₹1,29,999</h2>
+
+                <del>₹1,49,999</del>
+
+                <span class="save">
+                    Save ₹20,000
+                </span>
+
+            </div>
+
+            <div class="spec-grid">
+
+                <div>
+
+                    <h4>RAM</h4>
+
+                    <p>12 GB</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Storage</h4>
+
+                    <p>512 GB</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Processor</h4>
+
+                    <p>A19 Pro</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Display</h4>
+
+                    <p>6.9" OLED</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Refresh Rate</h4>
+
+                    <p>120Hz</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Battery</h4>
+
+                    <p>5200mAh</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Rear Camera</h4>
+
+                    <p>50MP + 48MP + 12MP</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Front Camera</h4>
+
+                    <p>24MP</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Charging</h4>
+
+                    <p>45W Fast</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Network</h4>
+
+                    <p>5G</p>
+
+                </div>
+
+                <div>
+
+                    <h4>OS</h4>
+
+                    <p>iOS 27</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Warranty</h4>
+
+                    <p>1 Year</p>
+
+                </div>
+
+            </div>
+
+            <div class="color-section">
+
+                <h3>Available Colors</h3>
+
+                <div class="colors">
+
+                    <span class="orange"></span>
+
+                    <span class="silver"></span>
+
+                    <span class="black"></span>
+
+                    <span class="gold"></span>
+
+                </div>
+
+            </div>
+
+            <div class="storage-section">
+
+                <button>256GB</button>
+
+                <button class="active-storage">
+                    512GB
+                </button>
+
+                <button>1TB</button>
+
+            </div>
+
+            <div class="feature-list">
+
+                ✔ 1 Year Brand Warranty <br>
+
+                ✔ Free Delivery Tomorrow <br>
+
+                ✔ No Cost EMI Available <br>
+
+                ✔ Exchange Offer upto ₹35,000 <br>
+
+                ✔ 7 Days Replacement <br>
+
+                ✔ Original Apple Product
+
+            </div>
+
+            <div class="featured-buttons">
+
+                <button class="buy-btn">
+
+                    Buy Now
+
+                </button>
+
+                <button class="cart-btn">
+
+                    Add To Cart
+
+                </button>
+
+                <button class="wish-btn">
+
+                    ❤ Wishlist
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FULL SPECIFICATIONS & DETAILS ================= -->
+
+    <div class="specification-box">
+
+        <div class="spec-header">
+
+            <h2>📋 Full Specifications</h2>
+
+            <button id="toggleSpec">
+                Show Details
+            </button>
+
+        </div>
+
+        <div class="spec-content" id="specContent">
+
+            <table>
+
+                <tr>
+                    <td>Brand</td>
+                    <td>Apple</td>
+                </tr>
+
+                <tr>
+                    <td>Model</td>
+                    <td>iPhone 17 Pro Max</td>
+                </tr>
+
+                <tr>
+                    <td>Processor</td>
+                    <td>A19 Pro Chip</td>
+                </tr>
+
+                <tr>
+                    <td>Operating System</td>
+                    <td>iOS 27</td>
+                </tr>
+
+                <tr>
+                    <td>RAM</td>
+                    <td>12GB</td>
+                </tr>
+
+                <tr>
+                    <td>Storage</td>
+                    <td>512GB</td>
+                </tr>
+
+                <tr>
+                    <td>Display</td>
+                    <td>6.9" OLED 120Hz</td>
+                </tr>
+
+                <tr>
+                    <td>Rear Camera</td>
+                    <td>50+48+12 MP</td>
+                </tr>
+
+                <tr>
+                    <td>Front Camera</td>
+                    <td>24 MP</td>
+                </tr>
+
+                <tr>
+                    <td>Battery</td>
+                    <td>5200mAh</td>
+                </tr>
+
+                <tr>
+                    <td>Charging</td>
+                    <td>45W Fast Charging</td>
+                </tr>
+
+                <tr>
+                    <td>Network</td>
+                    <td>5G</td>
+                </tr>
+
+                <tr>
+                    <td>SIM</td>
+                    <td>Dual Nano SIM</td>
+                </tr>
+
+                <tr>
+                    <td>Bluetooth</td>
+                    <td>5.4</td>
+                </tr>
+
+                <tr>
+                    <td>WiFi</td>
+                    <td>WiFi 7</td>
+                </tr>
+
+                <tr>
+                    <td>Water Resistance</td>
+                    <td>IP68</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- PERFORMANCE -->
+
+    <div class="performance-section">
+
+        <h2>Performance Score</h2>
+
+        <div class="progress-box">
+
+            <p>Gaming</p>
+
+            <div class="progress">
+
+                <span style="width:98%"></span>
+
+            </div>
+
+        </div>
+
+        <div class="progress-box">
+
+            <p>Camera</p>
+
+            <div class="progress">
+
+                <span style="width:97%"></span>
+
+            </div>
+
+        </div>
+
+        <div class="progress-box">
+
+            <p>Battery</p>
+
+            <div class="progress">
+
+                <span style="width:95%"></span>
+
+            </div>
+
+        </div>
+
+        <div class="progress-box">
+
+            <p>Display</p>
+
+            <div class="progress">
+
+                <span style="width:99%"></span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- WHATS IN BOX -->
+
+    <div class="box-items">
+
+        <h2>📦 What's In The Box</h2>
+
+        <ul>
+
+            <li>📱 iPhone 17 Pro Max</li>
+
+            <li>🔌 USB Type-C Cable</li>
+
+            <li>📖 User Manual</li>
+
+            <li>🪛 SIM Ejector</li>
+
+            <li>🛡 Warranty Card</li>
+
+        </ul>
+
+    </div>
+
+    <!-- ================= PREMIUM FEATURES ================= -->
+
+    <section class="premium-product">
+
+        <h2>🔥 Premium Experience</h2>
+
+        <div class="premium-grid">
+
+            <!-- PRODUCT VIDEO -->
+
+            <div class="https://youtu.be/ypGySPBoOIg?si=caLJ-DR4yYrYogeJ">
+
+                <h3>🎥 Product Preview</h3>
+
+                <video controls poster="iphone.jpg">
+
+                    <source src="iphone-video.mp4" type="video/mp4">
+
+                </video>
+
+            </div>
+
+            <!-- LIVE STATUS -->
+
+            <div class="live-status">
+
+                <h3>📈 Live Statistics</h3>
+
+                <p>👀 Watching Now :
+                    <span id="watchingCount">236</span>
+                </p>
+
+                <p>❤️ Wishlist :
+                    <span id="wishCount">1854</span>
+                </p>
+
+                <p>🛒 Sold Today :
+                    <span id="soldCount">458</span>
+                </p>
+
+                <p>📦 Stock Left :
+                    <span id="stockCount">23</span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FLASH SALE ================= -->
+
+    <section class="flash-sale">
+
+        <h2>⚡ Flash Sale</h2>
+
+        <div class="flash-grid">
+
+            <div class="flash-card">
+
+                <img src="WhatsApp Image 2026-06-18 at 10.49.48 PM (1).jpeg">
+
+                <h3>iPhone 17 Pro</h3>
+
+                <h4>₹1,09,999</h4>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+            <div class="flash-card">
+
+                <img src="samsung s25.jpg">
+
+                <h3>Galaxy S25 Ultra</h3>
+
+                <h4>₹99,999</h4>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+            <div class="flash-card">
+
+                <img src="one pluse pro.jpg">
+
+                <h3>OnePlus 13</h3>
+
+                <h4>₹74,999</h4>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRODUCTS SECTION START -->
+    <section class="products-section" id="products">
+
+        <h2>Featured Smartphones</h2>
+
+        <div class="products">
+            <!-- ================= PRODUCT 1 ================= -->
+
+            <div class="product-card">
+
+                <img src="images i phone orange.jpg" alt="iPhone 17 Pro">
+
+                <h3>iPhone 17 Pro</h3>
+
+                <p>256GB | Titanium orange</p>
+
+                <p class="price">₹1,19,999</p>
+
+                <p class="rating">⭐⭐⭐⭐⭐ (1245 Reviews)</p>
+
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <!-- ================= PRODUCT 2 ================= -->
+
+            <div class="product-card">
+
+                <img src="samsung-galaxy-s25-ultra-5g-titanium-silverblue-512gb-12gb-ram-front-back-view.png" alt="Samsung">
+
+                <h3>Samsung Galaxy S25 Ultra</h3>
+
+                <p>12GB RAM | 512GB</p>
+
+                <p class="price">₹99,999</p>
+
+                <p class="rating">⭐⭐⭐⭐⭐ (1012 Reviews)</p>
+
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <!-- ================= PRODUCT 3 ================= -->
+
+            <div class="product-card">
+
+                <img src="one plus.jpg" alt="OnePlus">
+
+                <h3>OnePlus 13</h3>
+
+                <p>16GB RAM | 512GB</p>
+
+                <p class="price">₹74,999</p>
+
+                <p class="rating">⭐⭐⭐⭐⭐ (890 Reviews)</p>
+
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <!-- ================= PRODUCT 4 ================= -->
+
+            <div class="product-card">
+
+                <img src="vivo 200 pro.jpg" alt="Vivo">
+
+                <h3>Vivo X200 Pro</h3>
+
+                <p>12GB RAM | 512GB</p>
+
+                <p class="price">₹84,999</p>
+
+                <p class="rating">⭐⭐⭐⭐⭐ (720 Reviews)</p>
+
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <!-- ================= PRODUCT 5 ================= -->
+
+            <div class="product-card">
+
+                <img src="xiaomi 15.jpg" alt="Xiaomi">
+
+                <h3>Xiaomi 15 Ultra</h3>
+
+                <p>16GB RAM | 512GB</p>
+
+                <p class="price">₹89,999</p>
+
+                <p class="rating">⭐⭐⭐⭐⭐ (990 Reviews)</p>
+
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <!-- ================= PRODUCT 6 ================= -->
+
+            <div class="product-card">
+
+                <img src="realme gt7.webp" alt="Realme">
+
+                <h3>Realme GT 7 Pro</h3>
+
+                <p>12GB RAM | 256GB</p>
+
+                <p class="price">₹49,999</p>
+
+                <p class="rating">⭐⭐⭐⭐☆ (610 Reviews)</p>
+
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <!-- ================= PRODUCT 7 ================= -->
+
+            <div class="product-card">
+
+                <img src="poco.jpg" alt="Poco">
+
+                <h3>Poco M5 10 Pro</h3>
+
+                <p>12GB RAM | 256GB</p>
+
+                <p class="price">₹1,09,999</p>
+
+                <p class="rating">⭐⭐⭐⭐⭐ (840 Reviews)</p>
+
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <!-- ================= PRODUCT 8 ================= -->
+
+            <div class="product-card">
+
+                <img src="nothing.jpg" alt="Nothing">
+
+                <h3>Nothing Phone 3</h3>
+
+                <p>12GB RAM | 256GB</p>
+
+                <p class="price">₹54,999</p>
+
+                <p class="rating">⭐⭐⭐⭐☆ (510 Reviews)</p>
+
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <!-- ================= PRODUCT 9 ================= -->
+
+            <div class="product-card">
+
+                <img src="redmi.jpg" alt="redmi">
+
+                <h3> Redmi pro Pro</h3>
+
+                <p>12GB RAM | 256GB</p>
+
+                <p class="price">₹39,999</p>
+
+                <p class="rating">⭐⭐⭐⭐☆ (430 Reviews)</p>
+
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <!-- ================= PRODUCT 10 ================= -->
+
+            <div class="product-card">
+
+                <img src="oppo.jpg" alt="Oppo">
+
+                <h3>Oppo Find X8 Pro</h3>
+
+                <p>16GB RAM | 512GB</p>
+
+                <p class="price">₹79,999</p>
+
+                <p class="rating">⭐⭐⭐⭐⭐ (680 Reviews)</p>
+
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= AI RECOMMENDATIONS ================= -->
+
+    <section class="ai-section">
+
+        <h2>🤖 AI Recommended For You</h2>
+
+        <p class="ai-subtitle">
+            Based on your shopping activity
+        </p>
+
+        <div class="ai-products">
+
+            <div class="ai-card">
+
+                <span class="best">BEST SELLER</span>
+
+                <img src="white i phone.jpg">
+
+                <h3>iPhone 17 Pro Max</h3>
+
+                <p>Perfect for Photography</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+            <div class="ai-card">
+
+                <span class="best">TRENDING</span>
+
+                <img src="samsung black.webp">
+
+                <h3>Galaxy S25 Ultra</h3>
+
+                <p>Best Android Flagship</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+            <div class="ai-card">
+
+                <span class="best">EDITOR'S CHOICE</span>
+
+                <img src="one plus black.jpg">
+
+                <h3>OnePlus 13</h3>
+
+                <p>Gaming Beast</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= COMPARE PHONES (QUICK VIEW) ================= -->
+
+    <section class="compare-section">
+
+        <h2>📊 Compare Phones</h2>
+
+        <div class="compare-grid">
+
+            <div class="compare-card">
+
+                <img src="images apples.jpg">
+
+                <h3>iPhone 17 Pro Max</h3>
+
+                <p>12GB | 512GB</p>
+
+                <p>₹1,29,999</p>
+
+            </div>
+
+            <div class="vs">
+                VS
+            </div>
+
+            <div class="compare-card">
+
+                <img src="kv_global_PC_v2.jpg">
+
+                <h3>Galaxy S25 Ultra</h3>
+
+                <p>12GB | 512GB</p>
+
+                <p>₹1,09,999</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SMART SPECIFICATION COMPARISON TABLE ================= -->
+
+    <section class="comparison-table">
+
+        <h2>📊 Compare Specifications</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Feature</th>
+
+                    <th>iPhone 17 Pro Max</th>
+
+                    <th>Galaxy S25 Ultra</th>
+
+                    <th>OnePlus 13</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>Processor</td>
+
+                    <td>A19 Pro</td>
+
+                    <td>Snapdragon 8 Elite</td>
+
+                    <td>Snapdragon 8 Elite</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>RAM</td>
+
+                    <td>12GB</td>
+
+                    <td>12GB</td>
+
+                    <td>16GB</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Storage</td>
+
+                    <td>512GB</td>
+
+                    <td>512GB</td>
+
+                    <td>512GB</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Display</td>
+
+                    <td>6.9 OLED</td>
+
+                    <td>6.9 AMOLED</td>
+
+                    <td>6.82 AMOLED</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Battery</td>
+
+                    <td>5200mAh</td>
+
+                    <td>5000mAh</td>
+
+                    <td>6000mAh</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Camera</td>
+
+                    <td>50+48+12MP</td>
+
+                    <td>200+50+50MP</td>
+
+                    <td>50+50+50MP</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Charging</td>
+
+                    <td>45W</td>
+
+                    <td>45W</td>
+
+                    <td>100W</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Price</td>
+
+                    <td>₹1,29,999</td>
+
+                    <td>₹1,09,999</td>
+
+                    <td>₹74,999</td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <!-- ================= OFFERS SECTION ================= -->
+
+    <section class="offers" id="offers">
+
+        <h2>🔥 Today's Best Offers</h2>
+
+        <div class="offer-container">
+
+            <div class="offer-box">
+
+                <h3>Exchange Bonus</h3>
+
+                <p>Up to ₹20,000 Exchange Value</p>
+
+            </div>
+            <div class="offer-timer">
+
+                Offer Ends In :
+
+                <span id="offerTimer"></span>
+
+            </div>
+
+            <div class="offer-box">
+
+                <h3>No Cost EMI</h3>
+
+                <p>Starting from ₹2,999/month</p>
+
+            </div>
+
+            <div class="offer-box">
+
+                <h3>Bank Offer</h3>
+
+                <p>10% Instant Discount on HDFC Cards</p>
+
+            </div>
+
+            <div class="offer-box">
+
+                <h3>Free Delivery</h3>
+
+                <p>All Over India</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= UTILITY ACTIONS (PINCODE & COUPON) ================= -->
+
+    <section class="delivery-check">
+
+        <h2>📍 Check Delivery</h2>
+
+        <input type="number" id="pincode" placeholder="Enter Pincode">
+
+        <button id="checkPin">Check</button>
+
+        <p id="pinResult"></p>
+
+    </section>
+
+    <section class="coupon-box">
+
+        <h2>Apply Coupon</h2>
+
+        <input type="text" id="couponCode" placeholder="Enter Coupon">
+
+        <button id="applyCoupon">
+            Apply
+        </button>
+
+        <p id="couponMessage"></p>
+
+    </section>
+
+    <!-- ================= CUSTOMER REVIEWS ================= -->
+
+    <section class="reviews" id="reviews">
+
+        <h2>What Our Customers Say</h2>
+
+        <div class="review-container">
+
+            <div class="review-card">
+
+                <img src="user1.jpg" alt="Customer">
+
+                <h3>Ruhi singh</h3>
+
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p>
+                    Amazing smartphone. Camera quality is outstanding and
+                    battery backup is excellent.
+                </p>
+
+            </div>
+
+            <div class="review-card">
+
+                <img src="user2.jpg" alt="Customer">
+
+                <h3>Priya Singh</h3>
+
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p>
+                    Delivery was very fast and packaging was excellent.
+                    Highly recommended.
+                </p>
+
+            </div>
+
+            <div class="review-card">
+
+                <img src="user3.jpg" alt="Customer">
+
+                <h3>Amit Kumar</h3>
+
+                <div class="stars">
+                    ⭐⭐⭐⭐☆
+                </div>
+
+                <p>
+                    Best gaming phone under this budget.
+                    Performance is super smooth.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- WRITE REVIEW FORM -->
+
+    <section class="review-form">
+
+        <h2>Write Review</h2>
+
+        <input type="text" placeholder="Your Name">
+
+        <textarea placeholder="Write your Review"></textarea>
+
+        <button>
+            Submit Review
+        </button>
+
+    </section>
+
+    <!-- ================= FAQ SECTION ================= -->
+
+    <section class="faq">
+
+        <h2>❓Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+
+            <h3 class="question">
+                Does it support 5G?
+            </h3>
+
+            <p class="answer">
+                Yes, it supports all Indian 5G bands.
+            </p>
+
+        </div>
+
+        <div class="faq-item">
+
+            <h3 class="question">
+                Is Charger Included?
+            </h3>
+
+            <p class="answer">
+                USB-C Cable Included. Adapter sold separately.
+            </p>
+
+        </div>
+
+        <div class="faq-item">
+
+            <h3 class="question">
+                Does it have Wireless Charging?
+            </h3>
+
+            <p class="answer">
+                Yes, MagSafe Wireless Charging Supported.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TRUST SECTION ================= -->
+
+    <section class="trust-section">
+
+        <div class="trust-box">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h3>100% Secure Payment</h3>
+
+            <p>SSL encrypted payment gateway.</p>
+
+        </div>
+
+        <div class="trust-box">
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            <h3>Fast Delivery</h3>
+
+            <p>Free delivery all over India.</p>
+
+        </div>
+
+        <div class="trust-box">
+
+            <i class="fa-solid fa-award"></i>
+
+            <h3>Genuine Products</h3>
+
+            <p>Only Original Brand Warranty Products.</p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PAYMENT SECTION ================= -->
+
+    <section class="payment-section">
+
+        <h2>Accepted Payment Methods</h2>
+
+        <div class="payment-icons">
+
+            <img src="">
+
+            <img src="mastercard-logo.png">
+
+            <img src="paytm.png">
+
+            <img src="google-pay-india.png">
+
+            <img src="bhim.png">
+
+            <img src="phone pay 2.png">
+
+        </div>
+
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter">
+
+        <h2>Subscribe For Latest Offers</h2>
+
+        <p>
+            Get exclusive smartphone deals directly in your inbox.
+        </p>
+
+        <input type="email"
+            placeholder="Enter your Email">
+
+        <button>
+            Subscribe
+        </button>
+
+    </section>
+
+    <!-- ================= SUPPORT ================= -->
+
+    <section class="support" id="contact">
+
+        <h2>Need Help?</h2>
+
+        <div class="support-grid">
+
+            <div>
+
+                <i class="fa-solid fa-phone"></i>
+
+                <h3>Call Us</h3>
+
+                <p>+91 7544096354</p>
+
+            </div>
+
+            <div>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <h3>Email</h3>
+
+                <p>support@mobilehubpro.com</p>
+
+            </div>
+
+            <div>
+
+                <i class="fa-solid fa-headset"></i>
+
+                <h3>24×7 Support</h3>
+
+                <p>We're always here to help.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SOCIAL ================= -->
+
+    <section class="follow-us">
+
+        <h2>Follow Us</h2>
+
+        <div class="social-links">
+
+            <a href="#">
+                <i class="fab fa-facebook"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-youtube"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-twitter"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+
+                <h2>📱 MobileHub Pro</h2>
+
+                <p>
+                    India's Trusted Smartphone Store.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="#">Home</a></li>
+
+                    <li><a href="#products">Products</a></li>
+
+                    <li><a href="#offers">Offers</a></li>
+
+                    <li><a href="#reviews">Reviews</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Contact</h3>
+
+                <p>📞 +91 7544096354</p>
+
+                <p>📧 support@mobilehubpro.com</p>
+
+                <p>📍 India</p>
+                <p>
+                    © <span id="year"></span> MobileHub Pro. All Rights Reserved.
+                </p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+            © 2026 MobileHub Pro. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- ================= FLOATING WIDGETS & DRAWERS ================= -->
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917544096354"
+       class="whatsapp-btn"
+       target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back To Top -->
+    <button id="topBtn">
+        ↑
+    </button>
+
+    <!-- CART DRAWER -->
+    <div id="cartDrawer">
+        <h2>🛒 Shopping Cart</h2>
+        <div id="cartItems">
+            No Products Added
+        </div>
+        <button id="closeCart">
+            Close
+        </button>
+    </div>
+
+    <!-- Notification Badge Widget -->
+    <div class="notification">
+        <i class="fa-solid fa-bell"></i>
+        <span id="notificationCount">3</span>
+    </div>
+
+    <!-- Dark Mode Toggle Widget -->
+    <div class="theme-toggle" id="themeToggle">
+        🌙
+    </div>
+
+    <!-- ================= POPUPS ================= -->
+
+    <!-- LOGIN POPUP -->
+    <div id="loginPopup" class="popup">
+        <div class="popup-box">
+            <span class="closePopup">&times;</span>
+            <h2>Login</h2>
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <button>Login</button>
+            <p>Don't have an account? <a href="#" id="openSignup">Sign Up</a></p>
+        </div>
+    </div>
+
+    <!-- SIGNUP POPUP -->
+    <div id="signupPopup" class="popup">
+        <div class="popup-box">
+            <span class="closeSignup">&times;</span>
+            <h2>Create Account</h2>
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <button>Create Account</button>
+        </div>
+    </div>
+
+    <!-- Main JavaScript File Link -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
